@@ -243,14 +243,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .primary-nav { position: absolute; top: 70px; left: 0; right: 0; display: none; padding: 20px; background: white; box-shadow: 0 20px 35px rgba(4,35,55,.15); }
   .primary-nav.is-open { display: grid; }
-  .primary-nav > a:not(.button):not(.nav-phone) { display: block; padding: 8px; font-size: 15px; }
+  .primary-nav > a:not(.button):not(.nav-phone) { display: block; padding: 6px 8px; font-size: 11px; letter-spacing: .05em; }
   .nav-phone { padding: 8px; }
-  .primary-nav > a:not(.button):not(.nav-phone) { font-size: 16px; letter-spacing: .12em; }
+  .primary-nav > a:not(.button):not(.nav-phone) { font-size: 11px; letter-spacing: .05em; }
   .hero { min-height: 680px; align-items: end; background-position: 62% center; }
-  .hero__overlay { background: linear-gradient(0deg, rgba(2,27,42,.98) 2%, rgba(2,30,45,.84) 57%, rgba(2,30,45,.3) 100%); }
+  .hero__overlay { background: linear-gradient(0deg, rgba(2,27,42,.66) 2%, rgba(2,30,45,.44) 57%, rgba(2,30,45,.06) 100%); }
   .hero__content { padding-bottom: 70px; }
-  .hero h1 { font-size: clamp(52px, 17vw, 72px); }
-  .hero__lead { margin: 23px 0 27px; font-size: 15px; }
+  .hero h1 { font-size: clamp(48px, 15vw, 66px); }
+  .hero__lead { margin: 22px 0 27px; font-size: 14px; }
   .hero__actions { align-items: flex-start; flex-direction: column; gap: 19px; }
   .hero__proof { flex-wrap: wrap; gap: 12px 19px; margin-top: 29px; }
   .hero__rating { display: none; }
